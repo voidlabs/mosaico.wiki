@@ -29,5 +29,6 @@ These dependencies could be replaced with others, having enough time and will ;-
 * Grunt for the build
 * Bower for the dependencies
 * Browserify for the client bundle
+* LESS and Autoprefixer for the CSS
 * Jasmine for testing (well, we need a lot more tests!!!)
 * PhantomJS for the template thumbnails generation process

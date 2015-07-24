@@ -21,8 +21,9 @@ Our idea is that any html email template should be adaptable to mosaico by just 
 ## Extension / Customization
 Image editing is pluggable: we use MoxieManager commercial image editor, but you can plug another plugin (e.g: Aviary) by writing a small function in javascript.
 
-## Backend
-We use PHP as our backend. At this time we use FileUpload PHP backend to upload images or browser uploaded images.
+## Minimal Backend
+We try to do most things on the client, using Javascript: this way the library is more portable and less dependend to server side technologies.
+We use PHP as our backend. At this time we use FileUpload PHP backend to upload images or browser uploaded images. The only other operation we run "serverside" is the "CSS inlining": this could be moved to the client too, but we already had tested code in PHP for that job, so we left this in the backend.
 
 ## Current Limitation
 * No support for parametrized "conditional comments": your template can use conditional comments (e.g. for Outlook hacks) but you can't let user defined content/configurations to alter their content.

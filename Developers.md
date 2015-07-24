@@ -8,7 +8,6 @@ Some component (like the template parser/converter) have lighter dependencies (i
 * jQuery-UI
 * Knockout-jQueryUI KO bridge to widgets
 * Knockout-Sortable KO bridge to jQuery sortable
-* Knockout-Undomanager our own undo/redo library for Knockout
 * Mensch - A decent CSS parser
 
 ## Lighter dependencies
@@ -18,6 +17,8 @@ These dependencies could be replaced with others, having enough time and will ;-
 * Evo-Colorpicker to pick colors: could be replaced, but we liked this more than other colorpickers.
 * jQueryUI-Touch-Punch for touch support: if you want to "touch" anything you need this because Mosaico doesn't deal with touch events.
 * jQuery-FileUpload (load-image, canvas-to-block...): this could be replaced with a lightweight upload library, but we already had implemented this one when we still supported IE8 and it works fine, so we never decided to move further)
+* Knockout-Undomanager our own undo/redo library for Knockout: you can remove this if you don't need the undo/redo feature.
+
 
 # Components and Architecture
 * The main "input" for the library is the html template: loading a template means parsing it, creating the "editors" and creating the "editable blocks".

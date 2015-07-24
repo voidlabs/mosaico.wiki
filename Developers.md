@@ -1,20 +1,23 @@
 Mosaico is heavily based on Knockout.js for templating and binding. Knockout architecture was ideal to build a flexible Email Editor without compromising performance.
 
 ## Strong Dependencies
+These are used a lot in the code, so I don't think they will get replaced anytime soon.
+Some component (like the template parser/converter) have lighter dependencies (it can be run on the server side, too)
 * Knockout
 * jQuery
 * jQuery-UI
 * Knockout-jQueryUI KO bridge to widgets
 * Knockout-Sortable KO bridge to jQuery sortable
 * Knockout-Undomanager our own undo/redo library for Knockout
-* jQuery-FileUpload (load-image, canvas-to-block...)
 * Mensch - A decent CSS parser
 
 ## Lighter dependencies
-* Tinymce for text editing
-* Toastr for on screen notifications
-* Evo-Colorpicker to pick colors.
-* jQueryUI-Touch-Punch for touch support
+These dependencies could be replaced with others, having enough time and will ;-)
+* Tinymce for text editing: We already added a lot of tweak for TinyMCE "inline", so I don't suggest anyone to try using "Inline CKEditor", but it should be feasible.
+* Toastr for on screen notifications: easy to replace.
+* Evo-Colorpicker to pick colors: could be replaced, but we liked this more than other colorpickers.
+* jQueryUI-Touch-Punch for touch support: if you want to "touch" anything you need this because Mosaico doesn't deal with touch events.
+* jQuery-FileUpload (load-image, canvas-to-block...): this could be replaced with a lightweight upload library, but we already had implemented this one when we still supported IE8 and it works fine, so we never decided to move further)
 
 # Components and Architecture
 * The main "input" for the library is the html template: loading a template means parsing it, creating the "editors" and creating the "editable blocks".

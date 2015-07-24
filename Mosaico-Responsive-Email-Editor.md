@@ -16,7 +16,7 @@ Mosaico automatically tracks what editors to show you in the toolbox based on th
 
 ## Template Language
 A language already exists, but we are still making major changes to it, so to make it easy to use for basic usages and flexible enough when needed.
-Our idea is that any html email template should be adaptable to mosaico by just adding some attribute in your tags, some special <style> and some special CSS properties: we name this "progressive editability".
+Our idea is that any html email template should be adaptable to mosaico by just adding some attribute in your tags, some special &lt;style&gt; and some special CSS properties: we name this "progressive editability".
 
 ## Extension / Customization
 Image editing is pluggable: we use MoxieManager commercial image editor, but you can plug another plugin (e.g: Aviary) by writing a small function in javascript.

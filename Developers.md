@@ -24,3 +24,10 @@ These dependencies could be replaced with others, having enough time and will ;-
 * So the input template runs through the "Converter" that outputs a "template definition model" and a set of knockout templates that will be used for the wysiwyg editing and for the preview/output generation.
 * The "template definition model" is also processed by the "editors generator" that will generate knockout templates to be used for editing.
 * The "template definition model" is also processed by the "model generator" that generates the "content model" specific for the original template and a "block model" for each block defined by the template.
+
+# Build/Tests Depdendencies
+* Grunt for the build
+* Bower for the dependencies
+* Browserify for the client bundle
+* Jasmine for testing (well, we need a lot more tests!!!)
+* PhantomJS for the template thumbnails generation process

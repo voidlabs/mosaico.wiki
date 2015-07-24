@@ -34,6 +34,7 @@ Currently supports any modern browser.
 * Mozilla Firefix >= 20
 * Apple Safari >= 5
 * Internet Explorer >= 10
+
 ### What about older Internet Explorer?
 At the early stages we tried to make Mosaico compatible with IE8+ but we soon ditched that choice and moved to IE10+
 * We had to add a lot of custom code only to support IE8

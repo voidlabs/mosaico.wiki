@@ -25,7 +25,7 @@ These dependencies could be replaced with others, having enough time and will ;-
 * The "template definition model" is also processed by the "editors generator" that will generate knockout templates to be used for editing.
 * The "template definition model" is also processed by the "model generator" that generates the "content model" specific for the original template and a "block model" for each block defined by the template.
 
-# Build/Tests Depdendencies
+# Build/Tests Dependencies
 * Grunt for the build
 * Bower for the dependencies
 * Browserify for the client bundle

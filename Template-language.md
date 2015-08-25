@@ -4,20 +4,31 @@ Work in progress:
 data-ko Attributes:
 
 data-ko-display="condition" => the element and children are displayed only when condition is true.
+
 data-ko-wrap="condition" => if condition is false this element is removed (but the content is kept)
+
 data-ko-block="blockname" => defines a new block 
+
 data-ko-editable="propname" => define an editable content (image or text)
 - for img: data-ko-placeholder-height/data-ko-placeholder-width
 - for inline elements, or for div.
+
 data-ko-container="main" (container name must be "main" at this time) => defines the block container
+
 data-ko-link="propname" => alias for data-ko-unwrap + -ko-attr-href
+
 
 -ko-properties as CSS styles:
 
+
 -ko-bind-text: @prop => replaces the content of the tag with the text contained in prop variable
+
 -ko-bind-html: @prop => replaces the content of the tag with the html contained in prop variable
+
 -ko-attr-#attrname#: @prop => replaces the value of the attribute #attrname# with the value of prop
+
 -ko-#propertyname#: @prop => replaces the value of the CSS property #propertyname# with the value of prop variable.
+
 
 Shorthands
 border-color: red transparent; -ko-border-color: @borderColor transparent;
@@ -31,8 +42,7 @@ width: 50px; -ko-width: @[100 - imageWidth];
 
 ADVANCED
 
-``
-<style>
+    <style>
     @supports -ko-blockdefs {
       type { 
         label: ...;
@@ -42,6 +52,11 @@ ADVANCED
       type:preview { ... }
     }
     </style>
-``
 
 [data-ko-block=blockName] special selector
+
+
+
+When referencing a variable for the first time it will be automatically defined.
+
+When you use -ko-attr-* or -ko-* it must be preceeded by the related attribute/property that will be used as default value.

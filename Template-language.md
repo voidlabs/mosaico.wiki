@@ -39,6 +39,8 @@ background-image: url('background.png'); -ko-background-image: url('@[background
 
 Expressions
 width: 50px 3px; -ko-width: @[100 - imageWidth]px 3px;
+Ternary
+width: 50px 3px; -ko-width: @[imageWith]px @[imageWith > 100 ? 10 : 5]px;
 
 ADVANCED
 

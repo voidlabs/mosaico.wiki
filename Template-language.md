@@ -38,7 +38,7 @@ font-size: 30px; -ko-font-size: @[vertical]px;
 background-image: url('background.png'); -ko-background-image: url('@[backgroundSrc]');
 
 Expressions
-width: 50px; -ko-width: @[100 - imageWidth];
+width: 50px 3px; -ko-width: @[100 - imageWidth]px 3px;
 
 ADVANCED
 

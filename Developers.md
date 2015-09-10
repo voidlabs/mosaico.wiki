@@ -3,12 +3,12 @@ Mosaico is heavily based on Knockout.js for templating and binding. Knockout arc
 ## Strong Dependencies
 These are used a lot in the code, so I don't think they will get replaced anytime soon.
 Some component (like the template parser/converter) have lighter dependencies (it can be run on the server side, too)
-* Knockout
+* [Knockout](https://github.com/knockout/knockout)
 * jQuery
 * jQuery-UI
-* Knockout-jQueryUI KO bridge to widgets
-* Knockout-Sortable KO bridge to jQuery sortable
-* Mensch - A decent CSS parser
+* [Knockout-jQueryUI](https://github.com/gvas/knockout-jqueryui) KO bridge to widgets
+* [Knockout-Sortable](https://github.com/rniemeyer/knockout-sortable) KO bridge to jQuery sortable
+* [Mensch](https://github.com/brettstimmerman/mensch) - A decent CSS parser
 
 ## Lighter dependencies
 These dependencies could be replaced with others, having enough time and will ;-)
@@ -17,7 +17,7 @@ These dependencies could be replaced with others, having enough time and will ;-
 * Evo-Colorpicker to pick colors: could be replaced, but we liked this more than other colorpickers.
 * jQueryUI-Touch-Punch for touch support: if you want to "touch" anything you need this because Mosaico doesn't deal with touch events.
 * jQuery-FileUpload (load-image, canvas-to-block...): this could be replaced with a lightweight upload library, but we already had implemented this one when we still supported IE8 and it works fine, so we never decided to move further)
-* Knockout-Undomanager our own undo/redo library for Knockout: you can remove this if you don't need the undo/redo feature.
+* [Knockout-Undomanager](https://github.com/bago/knockout-undomanager) our own undo/redo library for Knockout: you can remove this if you don't need the undo/redo feature.
 
 
 # Components and Architecture

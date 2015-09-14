@@ -1,7 +1,10 @@
-Work in progress:
-=================
+# Work in progress
+We currently have a complete "low level" template language: we are working on a simpler template language to get started solving most content-editing issues without the need to learn a whole language...
+Stay tuned, and contact us to let us know your needs, so we can take them into consideration for the next releases!
 
-data-ko Attributes:
+## Current language structures
+
+### data-ko Attributes:
 
 data-ko-display="condition" => the element and children are displayed only when condition is true.
 
@@ -18,7 +21,7 @@ data-ko-container="main" (container name must be "main" at this time) => defines
 data-ko-link="propname" => alias for data-ko-unwrap + -ko-attr-href
 
 
--ko-properties as CSS styles:
+### -ko-properties as CSS styles:
 
 
 -ko-bind-text: @prop => replaces the content of the tag with the text contained in prop variable
@@ -30,19 +33,19 @@ data-ko-link="propname" => alias for data-ko-unwrap + -ko-attr-href
 -ko-#propertyname#: @prop => replaces the value of the CSS property #propertyname# with the value of prop variable.
 
 
-Shorthands
+#### Shorthands
 border-color: red transparent; -ko-border-color: @borderColor transparent;
 
-Values needing non spaced concatenation
+#### Values needing non spaced concatenation
 font-size: 30px; -ko-font-size: @[vertical]px;
 background-image: url('background.png'); -ko-background-image: url('@[backgroundSrc]');
 
-Expressions
+#### Expressions
 width: 50px 3px; -ko-width: @[100 - imageWidth]px 3px;
-Ternary
+#### Ternary
 width: 50px 3px; -ko-width: @[imageWith]px @[imageWith > 100 ? 10 : 5]px;
 
-ADVANCED
+## ADVANCED
 
     <style>
     @supports -ko-blockdefs {

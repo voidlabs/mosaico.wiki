@@ -2,6 +2,9 @@
 We currently have a complete "low level" template language: we are working on a simpler template language to get started solving most content-editing issues without the need to learn a whole language...
 Stay tuned, and contact us to let us know your needs, so we can take them into consideration for the next releases!
 
+# WARNING
+Here is just a raw list of language constructs: at this time you can't learn from this document. Get in touch with us so we know there is interest in learning Mosaico template-language!
+
 ## Current language structures
 
 ### data-ko Attributes:

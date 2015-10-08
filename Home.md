@@ -1,4 +1,4 @@
-Welcome to the mosaico wiki!
+Welcome to the Mosaico wiki!
 ## What is Mosaico?
 Mosaico is the FIRST OpenSource Email Editor. The first library of its kind. Mosaico lets you create Responsive Emails with an easy Drag & Drop interface, editing Images and Contents inline.
 

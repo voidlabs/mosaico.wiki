@@ -3,3 +3,5 @@ However, Mosaico, for working, **needs a server based backend**, for image uploa
 
 The gitHub open source distribution provide a minimal node.js backend suitable just for tests, your backend could be developed in any language. 
 For further information refer to the [example backend](https://github.com/voidlabs/mosaico/tree/master/backend)  provided by the distribution.
+
+Access Interpreting wrote a sample [PHP backend](https://github.com/ainterpreting/mosaico-php-backend) so you can start from there if you want to use mosaico with an Apache/PHP backend.

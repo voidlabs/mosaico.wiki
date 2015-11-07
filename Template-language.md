@@ -2,6 +2,27 @@
 We currently have a complete "low level" template language: we are working on a simpler template language to get started solving most content-editing issues without the need to learn a whole language...
 Stay tuned, and contact us to let us know your needs, so we can take them into consideration for the next releases!
 
+# Where to start
+Go to templates, create a new folder e.g. "mytemplate" and name your template "mytemplate/template-mytemplate.html". THen go to "index.html" and look for "viewModel" initialization and add your template reference there, so to make it show up in your index.
+```grunt makeThumbs:main:mytemplate``` will create the needed thumbnails for your template
+
+# Defining blocks
+As a start you need a data-ko-container="main" on the wrapper tag that contains your blocks and a data-ko-block="nameOfYouBlock" in each children of this container that you want to be draggable/droppable in the container.
+
+At this time you can only have a single "container" and it has to be named "main".
+
+Make sure the container is not a <table> because the browser will ad a <tbody> tag that will be the only children.
+So data-ko-container should be added to a <div> or a <td>.
+Also, at this time it is not supported to use it on <tbody> because we don't support having blocks defined on <tr> tags. Your blocks should be defined in <tables> tags (this is also a best practice for creating email because some email client is not happy to have one big long table, and it is better to have separate tables that looks like a single one.
+
+Blocks can be defined as "standalone" (not inside a container) or as children of the container: in the latter case you cannot have more tags between the container and the blocks.
+
+data-ko-block="internalNameOfYourBlock" attribute must be added to every block your want to define. children of a data-ko-container not including the data-ko-block will be discarded (your can use to sample your template when you open it in a browser, but they will be dropped by mosaico).
+
+Use the "Block" postfix when you name your block.
+
+Also make sure running an html validator in your template so to avoid wasting time in weird behaviours: mosaico parser may not be forgiving like your browser.
+
 # WARNING
 Here is just a raw list of language constructs: at this time you can't learn from this document. Get in touch with us so we know there is interest in learning Mosaico template-language!
 

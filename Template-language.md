@@ -6,7 +6,7 @@ Stay tuned, and contact us to let us know your needs, so we can take them into c
 Go to templates, create a new folder e.g. "mytemplate" and name your template "mytemplate/template-mytemplate.html". THen go to "index.html" and look for "viewModel" initialization and add your template reference there, so to make it show up in your index.
 ```grunt makeThumbs:main:mytemplate``` will create the needed thumbnails for your template
 
-# Defining blocks
+# STEP1: Defining blocks
 As a start you need a data-ko-container="main" on the wrapper tag that contains your blocks and a data-ko-block="nameOfYouBlock" in each children of this container that you want to be draggable/droppable in the container.
 
 At this time you can only have a single "container" and it has to be named "main".
@@ -23,6 +23,8 @@ Use the "Block" postfix when you name your block.
 
 Also make sure running an html validator in your template so to avoid wasting time in weird behaviours: mosaico parser may not be forgiving like your browser.
 
+Once you defined your blocks you should be able to run the makeThumbs script and to load your template in mosaico: it should give you on the left the list of your draggable blocks with their thumbnails and on the right you should see your template where data-ko-container has been emptied and accept your blocks to be dropped there.
+
 # WARNING
 Here is just a raw list of language constructs: at this time you can't learn from this document. Get in touch with us so we know there is interest in learning Mosaico template-language!
 
@@ -34,13 +36,14 @@ data-ko-display="condition" => the element and children are displayed only when 
 
 data-ko-wrap="condition" => if condition is false this element is removed (but the content is kept)
 
+data-ko-container="main" (container name must be "main" at this time) => defines the block container
+- at this time you can't use this on <table> or <tbody> or <tr>. Use it on <td> or <div> tags.
+
 data-ko-block="blockname" => defines a new block 
 
 data-ko-editable="propname" => define an editable content (image or text)
 - for img: data-ko-placeholder-height/data-ko-placeholder-width
-- for inline elements, or for div.
-
-data-ko-container="main" (container name must be "main" at this time) => defines the block container
+- for inline elements, or for div: mosaico automatically use the multiline editing (and the big toolbar) when you use data-ko-editable on <td> or <div> tags while it uses the single line editing (and the smaller toolbar) when you use it on other tags.
 
 data-ko-link="propname" => alias for data-ko-unwrap + -ko-attr-href
 

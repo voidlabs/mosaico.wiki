@@ -1,14 +1,40 @@
-Mosaico currently supports 2 types of plugins: widget plugins and viewModel plugins.
-Also, it supports "init"/"dispose" lifecycle "plugins.
+# Introduction.
+Mosaico currently supports 2 types of plugins: 
+- widget plugins which allow to add custom property editor to Mosaico.
+- viewModel plugins which allow to implement or expand Moscaio' overall behavior
 
-A plugin is an object (or a function) that you can pass to Mosaico.init or to Mosaico.start.
+In addition to this it supports "init"/"dispose" lifecycle. This allows plugins to specifiy custom specific actions to be performed when Mosaico starts up respectively when it is disposed.
+
+A plugin is an object (or a function) that you can pass to Mosaico.init or to Mosaico.start by passing it in an array. For example:
+
+```javascript
+  plugins = [function(vm) {window.viewModel = vm;}];  // this is a plugin
+  var ok = Mosaico.init({
+    imgProcessorBackend: basePath+'/img/',
+    emailProcessorBackend: basePath+'/dl/',
+    titleToken: "MOSAICO Responsive Email Designer",
+    fileuploadConfig: {
+      url: basePath+'/upload/',
+      // messages??
+    }
+  }, 
+  plugins         // here we pass the plugins to Mosaico.init
+);
+```
+
 
 # viewModel plugins
 A viewModel plugin exists in 2 forms:
-```function(viewModel) {  ... return { init: function(), dispose: function() }``` or ```{ viewModel: function(viewModel) {}, init: function(), dispose: function() }```.
-In all forms init/dispose are optionals.
+- ```function(viewModel) {  ... plugin action here ...; return { init: function(), dispose: function() }``` : plugin as function
+- ```{ viewModel: function(viewModel) {... plugin action here ...}, init: function(), dispose: function() }``` : plugin as object
 
-The simpler plugin is the plugin that expose mosaico viewModel to the window:
+TODO: when is the plugin action executed?
+
+Bothe are equivalent and can be mutually converted (see ??)
+
+In all forms `init`/`dispose` are optional depending if the plugin has contributions to Mosaico init or dispose.
+
+The simplest plugin is the plugin that expose mosaico viewModel to the window:
 
 ```function(viewModel) { window.viewModel = viewModel }```
 

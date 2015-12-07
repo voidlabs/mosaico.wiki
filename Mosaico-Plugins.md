@@ -25,12 +25,12 @@ A plugin is an object (or a function) that you can pass to Mosaico.init or to Mo
 
 # viewModel plugins
 A viewModel plugin exists in 2 forms:
-- ```function(viewModel) {  ... plugin action here ...; return { init: function(), dispose: function() }``` : plugin as function
+- ```function(viewModel) {  ... plugin action here ...; return { dispose: function() }``` : plugin as function
 - ```{ viewModel: function(viewModel) {... plugin action here ...}, init: function(), dispose: function() }``` : plugin as object
 
-TODO: when is the plugin action executed?
+The "viewModel" plugins are called after the template have been parsed and the default content has been loaded in the model and the editor has been built, just before starting "knockout" (starting knockout bindings makes the application "live").
 
-Bothe are equivalent and can be mutually converted (see ??)
+Both are equivalent the "function" style plugin is internally converted to the object style plugin.
 
 In all forms `init`/`dispose` are optional depending if the plugin has contributions to Mosaico init or dispose.
 

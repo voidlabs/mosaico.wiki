@@ -112,7 +112,7 @@ We probably should provide a "standard library" with most of this stuff already 
 
 The idea is you use "image" and "image.url" "image.src" "image.alt" instead of imageUrl, iamgeSrc, imageAlt so that the editor knows they have to be grouped on the left and that they are somehow linked (so when you select an image on the right side having the data-ko-editable="myImage.src" then the "myImage" object is also highlighted in the "Content tab" on the left.
 
-Each type/class declaration can declare a "label" and can be a "base type" (declaring the ediing "widget") or "extend a type" (declaring "extend" and the referenced type) or a complex object (declaring the "properties").
+Each type/class declaration can declare a "label" and can be a "base type" (declaring the editing "widget") or "extend a type" (declaring "extend" and the referenced type) or a complex object (declaring the "properties").
 Then you may find other kind of modifiers (like "help", "options") that maybe you'll get on your own.
 
 You can see also type:preview {} selector: this is advanced stuff used to create the "rounded previews" in the style tab for content styles.

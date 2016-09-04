@@ -1,9 +1,9 @@
 # Introduction.
 Mosaico currently supports 2 types of plugins: 
 - widget plugins which allow to add custom property editor to Mosaico.
-- viewModel plugins which allow to implement or expand Moscaio' overall behavior
+- viewModel plugins which allow to implement or expand Mosaico' overall behaviour
 
-In addition to this it supports "init"/"dispose" lifecycle. This allows plugins to specifiy custom specific actions to be performed when Mosaico starts up respectively when it is disposed.
+In addition to this it supports "init"/"dispose" lifecycle. This allows plugins to specify custom specific actions to be performed when Mosaico starts up respectively when it is disposed.
 
 A plugin is an object (or a function) that you can pass to Mosaico.init or to Mosaico.start by passing it in an array. For example (taken from editor.html):
 

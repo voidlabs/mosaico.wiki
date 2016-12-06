@@ -26,7 +26,13 @@ Also make sure running an html validator in your template so to avoid wasting ti
 Once you defined your blocks you should be able to run the makeThumbs script and to load your template in mosaico: it should give you on the left the list of your draggable blocks with their thumbnails and on the right you should see your template where data-ko-container has been emptied and accept your blocks to be dropped there.
 
 # WARNING
-Here is just a raw list of language constructs: at this time you can't learn from this document. Get in touch with us so we know there is interest in learning Mosaico template-language!
+Here is just a raw list of language constructs: at this time you can't easily learn from this document.
+
+We think that creating a good email template nowadays is really hard and needs a smart developer: if you are smart enough to create a good email template that will work fine in Outlook 2016 for Windows, in Gmail for Android, in Outlook.com Webmail and other weird environments then you will probably find easy to put your hands in our existing template and learn how it works by trial and error.
+
+If you don't know how Outlook 2016 requires conditional comments and how each client will "break" your template then you probably better should simply USE versafix with no attempts to alter it or create a new template.
+
+Get in touch with us so we know there is interest in learning Mosaico template-language!
 
 ## Current language structures
 

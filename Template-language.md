@@ -32,7 +32,9 @@ We think that creating a good email template nowadays is really hard and needs a
 
 If you don't know how Outlook 2016 requires conditional comments and how each client will "break" your template then you probably better should simply USE versafix with no attempts to alter it or create a new template.
 
-Get in touch with us so we know there is interest in learning Mosaico template-language!
+If you understood part of the language but need more help, then a good way to ask for more help is to provide a PR with improvements to the documention you already understood :-)
+
+That said, get in touch with us so we know there is interest in learning Mosaico template-language! We'll be happy to help anyone that will show to have tried for a while with no success.
 
 ## Current language structures
 

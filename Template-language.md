@@ -40,7 +40,7 @@ That said, get in touch with us so we know there is interest in learning Mosaico
 
 ### data-ko Attributes:
 
-data-ko-display="condition" => the element and children are displayed only when condition is true.
+data-ko-display="condition" => the element and children are displayed only when condition is true. When you use this attribute for a "hidden by default" element, then add a style="display: none" to your element, so that the preview of the html will match your default version. Mosaico will remove the display none when interpreting this attribute.
 
 data-ko-wrap="condition" => if condition is false this element is removed (but the content is kept)
 

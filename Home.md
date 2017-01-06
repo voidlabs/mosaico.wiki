@@ -4,29 +4,28 @@ Mosaico is the FIRST OpenSource Email Editor. The first library of its kind. Mos
 
 # What makes Mosaico Great?
 ## Mosaico library doesn't force any HTML
-The template itself defines what HTML will be present in the resulting email making the library more "future proof". The template author can implement the hacks he wants in the template.
+The "master-template" itself defines what HTML will be present in the resulting email making the library more "future proof". The master template author implements the hacks he wants in the resulting output.
 ## Mosaico doesn't define what is editable and what is "styleable"
-Again, the template author defines what blocks are available and how flexible they are: the template defines what are the editable texts, what are the editable images, what styles are available to be changed and what are the variants for the block.
+Again, the master-template author defines which blocks are available and how flexible they are: the master-template defines what are the editable texts, what are the editable images, what styles are available to be changed and what are the variants for each block.
 ## Fast
-Mosaico, while powerful, does not preclude performance! Editing should be fast and no one likes to wait seconds every time he clicks around or strokes some keys.
+Mosaico, while powerful, does not preclude performance! Editing should be fast and no one likes to wait seconds after each click or key stroke.
 ## Stress proof
-We don't like software to ask "are you sure?" because this creates stress: Mosaico don't ask you if you are sure about what you are doing because everything you do is undoable and redoable!
+We don't like software to ask "are you sure?" because this creates stress: Mosaico will not ask you if you are sure about what you are doing because everything you do is undoable and redoable!
 ## Automatic editors "dependency tracking"
-Mosaico automatically tracks what editors to show you in the toolbox based on the current configuration: let's say you have an option to hide or show a section of a block and you have a button inside that section then Mosaico will automatically show or hide the button style editors when you switch the flag to hide or show that section. No need to write this manually.
+Mosaico automatically tracks which "editing widgets" to show in the toolbox based on the current configuration: let's say you have an option to hide or show a section of a block and you have a button inside that section then Mosaico will automatically show or hide the button style editors when you switch the flag to hide or show that section. No need to write this manually: real magic! :-)
 
 ## Template Language
-A language already exists, but we are still making major changes to it, in order to make it easy to use for basic cases and flexible enough when needed.
+A complete language already exists, even if we are looking at making changes to it, in order to make it easy to use for basic cases and flexible enough when needed.
 Our idea is that any html email template should be adaptable to Mosaico by just adding some attribute in your tags, some special &lt;style&gt; and some special CSS properties: we name this "progressive editability".
 
 ## Extension / Customization
-Image editing is pluggable: we use MoxieManager commercial image editor, but you can plug another plugin (e.g: Aviary) by writing a small function in JavaScript.
+Image editing is pluggable: we use MoxieManager commercial image editor, but you can plug another plugin by writing a small function in JavaScript (just make sure the library you want to integrate is GPL compatible).
 
 ## Minimal Backend
 We try to do most things on the client, using JavaScript: this way the library is more portable and less dependent on server side technologies.
-We use PHP as our backend. At this time we use FileUpload PHP backend to upload images or browser uploaded images. The only other operation we run "server-side" is the "CSS inlining": this could be moved to the client too, but we already had tested code in PHP for that job, so we left this in the backend.
+We use PHP as our backend. At this time we use FileUpload PHP backend to upload images or browser uploaded images. There are opensource options for PHP and Python and creating a new backend is a "small task".
 
 ## Current Limitations
-* No support for parametrized "conditional comments": your template can use conditional comments (e.g. for Outlook hacks) but you can't let user-defined content/configurations alter their content.
 * Single dropzone and single level block list: You can currently have a single dropzone (named "mainBlocks") and this dropzone will contain a list of blocks.
 * No nested content: you can't drop blocks inside other blocks. This is by design because when you introduce "recursive" nesting you need a lot of selection tools that make the editors more complex. BTW we think a two-level solution could work and maybe a future version will implement it!
 

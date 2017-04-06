@@ -39,7 +39,7 @@ Currently supports any modern browser.
 
 Best in:
 * Google Chrome >= 40
-* Mozilla Firefix >= 35
+* Mozilla Firefox >= 35
 * Apple Safari >= 8
 * Microsoft Edge >= 13
 

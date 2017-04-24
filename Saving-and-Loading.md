@@ -7,7 +7,7 @@ First of all, like explained https://github.com/voidlabs/mosaico/wiki/Replacing-
 
 So, in order to save to your backend you have to write a backend endpoint that will receive the metadata+content structures and save them and then you will have to write a page to browse that saves and start mosaico with the old metadata+content.
 
-We plan to refactor mosaico so to make this kind of integration simpler (e.g: join metadata and content in a single docuemnt instead of dealing with 2 objects) but some coding will be needed because only you know what you want to do in the backend.
+We plan to refactor mosaico so to make this kind of integration simpler (e.g: join metadata and content in a single document instead of dealing with 2 objects) but some coding will be needed because only you know what you want to do in the backend.
 
 This issue is currently the best reference to create the "client-side" plugin:
 https://github.com/voidlabs/mosaico/issues/73

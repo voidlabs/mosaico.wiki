@@ -3,8 +3,14 @@ We currently have a complete "low level" template language: we are working on a 
 Stay tuned, and contact us to let us know your needs, so we can take them into consideration for the next releases!
 
 # Where to start
-Go to templates, create a new folder e.g. "mytemplate" and name your template "mytemplate/template-mytemplate.html". Then go to "index.html" and look for "viewModel" initialization and add your template reference there, so to make it show up in your index.
-```grunt makeThumbs:main:mytemplate``` will create the needed thumbnails for your template
+Take a look at the tutorial: https://github.com/voidlabs/mosaico/blob/master/templates/tutorial/mosaico-tutorial.md
+
+# Creating a new template
+* Create a new directory in 'templates', eg: 'mytemplate'
+* Create your template file inside it, eg: 'mytemplate/template-mytemplate.html'
+* Enable your template by editing Mosaico's 'index.html'. Look for the 'viewModel' initialization and add your template reference there.
+
+Note, ```grunt makeThumbs:main:mytemplate``` will create the needed thumbnails for your template
 
 # STEP1: Defining blocks
 As a start you need a data-ko-container="main" on the wrapper tag that contains your blocks and a data-ko-block="nameOfYouBlock" in each children of this container that you want to be draggable/droppable in the container.

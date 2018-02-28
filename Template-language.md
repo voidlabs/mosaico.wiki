@@ -10,7 +10,7 @@ Take a look at the tutorial: https://github.com/voidlabs/mosaico/blob/master/tem
 * Create your template file inside it, eg: 'mytemplate/template-mytemplate.html'
 * Enable your template by editing Mosaico's 'index.html'. Look for the 'viewModel' initialization and add your template reference there.
 
-Note, ```grunt makeThumbs:main:mytemplate``` will create the needed thumbnails for your template
+Note: you can have a look at [this project](https://github.com/voidlabs/versafix-template/blob/master/src/makeThumbs.js) to see we automatically create thumbnails for the versafix template.
 
 # STEP1: Defining blocks
 As a start you need a data-ko-container="main" on the wrapper tag that contains your blocks and a data-ko-block="nameOfYouBlock" in each children of this container that you want to be draggable/droppable in the container.
@@ -137,3 +137,7 @@ You can see also type:preview {} selector: this is advanced stuff used to create
 When referencing a variable for the first time it will be automatically defined.
 
 When you use -ko-attr-* or -ko-* it must be preceded by the related attribute/property that will be used as default value.
+
+# HTMML
+
+When you start having many blocks with many editable properties, your HTML will become bigger and bigger and harder to be maintained. We created [HTMML](https://github.com/voidlabs/htmml) mainly to help with this and [versafix-template](https://github.com/voidlabs/versafix-template) is created using HTMML.

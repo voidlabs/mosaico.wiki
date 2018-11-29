@@ -32,7 +32,7 @@ We use PHP as our backend. At this time we use FileUpload PHP backend to upload 
 ## Browser Support
 Currently supports any modern browser.
 * Google Chrome >= 30
-* Mozilla Firefix >= 20
+* Mozilla Firefox >= 20
 * Apple Safari >= 5
 * Internet Explorer >= 10
 * Microsoft Edge >= 11

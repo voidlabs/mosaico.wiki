@@ -17,6 +17,8 @@ Known backend implementations in the wild:
 
 *Ahmed Rehan* implemented a featured [CodeIgniter](https://github.com/ar27111994/Mosaico-CodeIgniter-Ion-Auth) backend implementing email queue and auth.
 
+*Davide Caffaratti* forked and optimize *Ahmed Rehan* using static class [PHP backend](https://github.com/davide-caffaratti/mosaico-php-backend)
+
 ### Python
 
 *Ryan Nowakowski* wrote a [Python/Django backend](https://github.com/tubaman/django-mosaic) and also wrote a [test-suite in Python](https://github.com/tubaman/mosaico-server-tests) to help testing Mosaico backends

@@ -34,7 +34,7 @@ Currently supports any modern browser.
 * Google Chrome >= 30
 * Mozilla Firefox >= 20
 * Apple Safari >= 5
-* Internet Explorer >= 10
+* Internet Explorer >= 11
 * Microsoft Edge >= 11
 
 Best in:
@@ -45,7 +45,10 @@ Best in:
 
 
 ### What about older Internet Explorer versions?
+
 In the early stages we tried to make Mosaico compatible with IE8+ but we soon ditched that choice and moved to IE10+
 * We had to add a lot of custom code only to support IE8
 * We had to limit the dependencies to libraries compatible with IE8
 * After working around every issue IE8 was too slow to support Mosaico Editing in a way that we consider "acceptable", also because it is usually installed on slow computers.
+
+Since 0.18.x (2022+) we dropped support for IE10 because one of our dependencies use block level functions from ES6 not supported in IE10: a workaround could be easy, but no one care about IE10 anymore.

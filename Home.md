@@ -29,12 +29,23 @@ We use PHP as our backend. At this time we use FileUpload PHP backend to upload 
 * Single dropzone and single level block list: You can currently have a single dropzone (named "mainBlocks") and this dropzone will contain a list of blocks.
 * No nested content: you can't drop blocks inside other blocks. This is by design because when you introduce "recursive" nesting you need a lot of selection tools that make the editors more complex. BTW we think a two-level solution could work and maybe a future version will implement it!
 
-## Browser Support
+## Browser Support for 0.18+
+Currently supports any modern browser.
+* Google Chrome >= 49
+* Mozilla Firefox >= 46
+* Apple Safari >= 10
+* Internet Explorer >= 11
+* Microsoft Edge >= 80
+
+Best in:
+* not Internet Explorer
+
+## Browser Support for 0.17.x and older
 Currently supports any modern browser.
 * Google Chrome >= 30
 * Mozilla Firefox >= 20
 * Apple Safari >= 5
-* Internet Explorer >= 11
+* Internet Explorer >= 10
 * Microsoft Edge >= 11
 
 Best in:
@@ -42,7 +53,6 @@ Best in:
 * Mozilla Firefox >= 35
 * Apple Safari >= 8
 * Microsoft Edge >= 13
-
 
 ### What about older Internet Explorer versions?
 

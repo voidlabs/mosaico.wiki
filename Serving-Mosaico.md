@@ -17,7 +17,7 @@ Known backend implementations in the wild:
 
 *Ahmed Rehan* implemented a featured [CodeIgniter](https://github.com/ar27111994/Mosaico-CodeIgniter-Ion-Auth) backend implementing email queue and auth.
 
-*Davide Caffaratti* forked and optimize *Ahmed Rehan* using static class [PHP backend](https://github.com/davide-caffaratti/mosaico-php-backend)
+*Davide Caffaratti* forked *Ahmed Rehan* using classes and add the possibility to save the created email as new model in mysql database [PHP backend](https://github.com/davide-caffaratti/mosaico-php-backend)
 
 ### Python
 
